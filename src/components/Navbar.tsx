@@ -9,10 +9,10 @@ import { Button } from './ui/Button';
 const navLinks = [
   { name: 'Home', path: '/' },
   { name: 'Courses', path: '/courses' },
+  { name: 'Mentors', path: '/#mentors' },
   { name: 'Results', path: '/results' },
   { name: 'Current Affairs', path: '/current-affairs' },
   { name: 'Resources', path: '/resources' },
-  { name: 'About', path: '/about' },
 ];
 
 export const Navbar = ({ user }: { user: any }) => {
